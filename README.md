@@ -57,7 +57,7 @@ The 'Eses Composition Golden Ratio' node is a non-destructive visualization / ex
 
 2.  **Clone this repository:**
     ```
-    git clone https://github.com/quasiblob/EsesCompositionGolderRatio.git
+    git clone https://github.com/quasiblob/EsesCompositionGoldenRatio.git
     ```
 
 3.  **Restart ComfyUI:**
