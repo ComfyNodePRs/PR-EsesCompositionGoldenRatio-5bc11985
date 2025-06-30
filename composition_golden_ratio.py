@@ -42,11 +42,11 @@
 # Usage:
 # Connect an image to the 'image' input. The guide will appear as an
 # overlay on the preview image within the node itself. Adjust the various
-
+#
 # parameters to manipulate the guide's position, size, and appearance in
 # real-time. The output 'image' tensor remains unaltered.
 #
-# Version: 1.0.1
+# Version: 1.0.2
 #
 # License: See LICENSE.txt
 #

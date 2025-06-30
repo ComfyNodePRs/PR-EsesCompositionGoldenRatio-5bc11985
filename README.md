@@ -5,7 +5,7 @@
 
 > [!CAUTION]
 > Before dowloading and using the contents of this repository, please read the LICENSE.txt and the disclaimer.
-> If you do not respect my efforts, then these tool may not be available in the future (I will report misuse) - Thank you!
+> If you do not respect my efforts, then these tools may not be available in the future (I will report misuse) - Thank you!
 
 
 ## Description
@@ -104,6 +104,8 @@ Eses Nodes/Visualization
 -
 
 ## Update History
+
+* 2025.6.30 Version 1.0.2 public version
 
 * 2025.6.28 Version 1.0.1 fixed node collapse related issue (node JS elements visible on canvas)
 
